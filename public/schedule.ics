@@ -7,62 +7,6 @@ X-WR-CALNAME:Lucene Ch. Weekly Schedule
 X-WR-TIMEZONE:Asia/Bangkok
 X-WR-CALDESC:Weekly livestream schedule for Lucene Ch. (Lucene - Polygon Project VTuber), sourced from the pinned schedule video https://www.youtube.com/watch?v=O4FtQpWRAB8 and, for weeks that video has not covered yet, from Polygon Project's weekly schedule for all its members
 BEGIN:VEVENT
-UID:lucene-schedule-2026-11-10@lucenech
-DTSTAMP:20261108T131548Z
-SEQUENCE:0
-X-SCHEDULE-SOURCE:polygon
-DTSTART:20261110T130000Z
-DTEND:20261110T150000Z
-SUMMARY:[Lucene Ch.] ออกแบบโพชั่นให้กับคุณ
-DESCRIPTION:ออกแบบโพชั่นให้กับคุณ\nLocal time: 2026-11-10 20:00 GMT+7 (Asia/Bangkok).\nDuration is an estimate (2h)\, actual stream length may vary.\nSchedule source: Polygon Project's weekly schedule for all its members\, published ahead of Lucene Ch.'s own schedule video.
-URL:https://www.youtube.com/@LucenePLG/live
-LOCATION:YouTube - Lucene Ch.
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:lucene-schedule-2026-11-11@lucenech
-DTSTAMP:20261108T131548Z
-SEQUENCE:0
-X-SCHEDULE-SOURCE:polygon
-DTSTART:20261111T110000Z
-DTEND:20261111T130000Z
-SUMMARY:[Lucene Ch.] ร้องเพลง
-DESCRIPTION:ร้องเพลง\nLocal time: 2026-11-11 18:00 GMT+7 (Asia/Bangkok).\nDuration is an estimate (2h)\, actual stream length may vary.\nSchedule source: Polygon Project's weekly schedule for all its members\, published ahead of Lucene Ch.'s own schedule video.
-URL:https://www.youtube.com/@LucenePLG/live
-LOCATION:YouTube - Lucene Ch.
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:lucene-schedule-2026-11-13@lucenech
-DTSTAMP:20261108T131548Z
-SEQUENCE:0
-X-SCHEDULE-SOURCE:polygon
-DTSTART:20261113T110000Z
-DTEND:20261113T130000Z
-SUMMARY:[Lucene Ch.] Membership
-DESCRIPTION:Membership\nLocal time: 2026-11-13 18:00 GMT+7 (Asia/Bangkok).\nDuration is an estimate (2h)\, actual stream length may vary.\nSchedule source: Polygon Project's weekly schedule for all its members\, published ahead of Lucene Ch.'s own schedule video.
-URL:https://www.youtube.com/@LucenePLG/live
-LOCATION:YouTube - Lucene Ch.
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:lucene-schedule-2026-11-13-2@lucenech
-DTSTAMP:20261108T131548Z
-SEQUENCE:0
-X-SCHEDULE-SOURCE:polygon
-DTSTART:20261113T150000Z
-DTEND:20261113T170000Z
-SUMMARY:[Lucene Ch.] พูดคุยก่อนงาน
-DESCRIPTION:พูดคุยก่อนงาน\nLocal time: 2026-11-13 22:00 GMT+7 (Asia/Bangkok).\nDuration is an estimate (2h)\, actual stream length may vary.\nSchedule source: Polygon Project's weekly schedule for all its members\, published ahead of Lucene Ch.'s own schedule video.
-URL:https://www.youtube.com/@LucenePLG/live
-LOCATION:YouTube - Lucene Ch.
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:lucene-schedule-2026-11-15@lucenech
 DTSTAMP:20261108T131548Z
 SEQUENCE:0
@@ -225,6 +169,76 @@ DTSTART:20261128T140000Z
 DTEND:20261128T160000Z
 SUMMARY:[Lucene Ch.] โฟโต้การ์ดของเน่ พร้อมให้ทุกคนแล้ว
 DESCRIPTION:โฟโต้การ์ดของเน่ พร้อมให้ทุกคนแล้ว\nLocal time: 2026-11-28 21:00 GMT+7 (Asia/Bangkok).\nDuration is an estimate (2h)\, actual stream length may vary.\nSchedule source: Polygon Project's weekly schedule for all its members\, published ahead of Lucene Ch.'s own schedule video.
+URL:https://www.youtube.com/@LucenePLG/live
+LOCATION:YouTube - Lucene Ch.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lucene-schedule-2026-12-01@lucenech
+DTSTAMP:20261128T131526Z
+SEQUENCE:0
+X-SCHEDULE-SOURCE:youtube
+DTSTART:20261201T143000Z
+DTEND:20261201T163000Z
+SUMMARY:[Lucene Ch.] Poly Flavor บริการน้ำชงพร้อมเสิร์ฟค่ะ
+DESCRIPTION:Poly Flavor บริการน้ำชงพร้อมเสิร์ฟค่ะ\nLocal time: 2026-12-01 21:30 GMT+7 (Asia/Bangkok).\nDuration is an estimate (2h)\, actual stream length may vary.\nSchedule source: https://www.youtube.com/watch?v=O4FtQpWRAB8
+URL:https://www.youtube.com/@LucenePLG/live
+LOCATION:YouTube - Lucene Ch.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lucene-schedule-2026-12-02@lucenech
+DTSTAMP:20261128T131526Z
+SEQUENCE:0
+X-SCHEDULE-SOURCE:youtube
+DTSTART:20261202T130000Z
+DTEND:20261202T150000Z
+SUMMARY:[Lucene Ch.] จะวาดรูปเน่ในธีมหน้าหนาว!
+DESCRIPTION:จะวาดรูปเน่ในธีมหน้าหนาว!\nLocal time: 2026-12-02 20:00 GMT+7 (Asia/Bangkok).\nDuration is an estimate (2h)\, actual stream length may vary.\nSchedule source: https://www.youtube.com/watch?v=O4FtQpWRAB8
+URL:https://www.youtube.com/@LucenePLG/live
+LOCATION:YouTube - Lucene Ch.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lucene-schedule-2026-12-03@lucenech
+DTSTAMP:20261128T131526Z
+SEQUENCE:0
+X-SCHEDULE-SOURCE:youtube
+DTSTART:20261203T120000Z
+DTEND:20261203T140000Z
+SUMMARY:[Lucene Ch.] ร้องเพลง
+DESCRIPTION:ร้องเพลง\nLocal time: 2026-12-03 19:00 GMT+7 (Asia/Bangkok).\nDuration is an estimate (2h)\, actual stream length may vary.\nSchedule source: https://www.youtube.com/watch?v=O4FtQpWRAB8
+URL:https://www.youtube.com/@LucenePLG/live
+LOCATION:YouTube - Lucene Ch.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lucene-schedule-2026-12-05@lucenech
+DTSTAMP:20261128T131526Z
+SEQUENCE:0
+X-SCHEDULE-SOURCE:youtube
+DTSTART:20261205T140000Z
+DTEND:20261205T160000Z
+SUMMARY:[Lucene Ch.] ไปช่อง MONACE
+DESCRIPTION:ไปช่อง MONACE\nLocal time: 2026-12-05 21:00 GMT+7 (Asia/Bangkok).\nDuration is an estimate (2h)\, actual stream length may vary.\nSchedule source: https://www.youtube.com/watch?v=O4FtQpWRAB8
+URL:https://www.youtube.com/@LucenePLG/live
+LOCATION:YouTube - Lucene Ch.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lucene-schedule-2026-12-06@lucenech
+DTSTAMP:20261128T131526Z
+SEQUENCE:0
+X-SCHEDULE-SOURCE:youtube
+DTSTART:20261206T140000Z
+DTEND:20261206T160000Z
+SUMMARY:[Lucene Ch.] Umamusume Pretty Derby
+DESCRIPTION:Umamusume Pretty Derby\nLocal time: 2026-12-06 21:00 GMT+7 (Asia/Bangkok).\nDuration is an estimate (2h)\, actual stream length may vary.\nSchedule source: https://www.youtube.com/watch?v=O4FtQpWRAB8
 URL:https://www.youtube.com/@LucenePLG/live
 LOCATION:YouTube - Lucene Ch.
 STATUS:CONFIRMED
