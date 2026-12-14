@@ -162,13 +162,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lucene-schedule-2026-12-14@lucenech
-DTSTAMP:20261213T131522Z
-SEQUENCE:0
-X-SCHEDULE-SOURCE:polygon
+DTSTAMP:20261214T131526Z
+SEQUENCE:1
+X-SCHEDULE-SOURCE:youtube
 DTSTART:20261214T030000Z
 DTEND:20261214T050000Z
 SUMMARY:[Lucene Ch.] SILVER PALACE
-DESCRIPTION:SILVER PALACE\nLocal time: 2026-12-14 10:00 GMT+7 (Asia/Bangkok).\nDuration is an estimate (2h)\, actual stream length may vary.\nSchedule source: Polygon Project's weekly schedule for all its members\, published ahead of Lucene Ch.'s own schedule video.
+DESCRIPTION:SILVER PALACE\nLocal time: 2026-12-14 10:00 GMT+7 (Asia/Bangkok).\nDuration is an estimate (2h)\, actual stream length may vary.\nSchedule source: https://www.youtube.com/watch?v=O4FtQpWRAB8
 URL:https://www.youtube.com/@LucenePLG/live
 LOCATION:YouTube - Lucene Ch.
 STATUS:CONFIRMED
@@ -176,13 +176,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lucene-schedule-2026-12-15@lucenech
-DTSTAMP:20261213T131522Z
-SEQUENCE:0
-X-SCHEDULE-SOURCE:polygon
+DTSTAMP:20261214T131526Z
+SEQUENCE:1
+X-SCHEDULE-SOURCE:youtube
 DTSTART:20261215T110000Z
 DTEND:20261215T130000Z
 SUMMARY:[Lucene Ch.] ร้องเพลง
-DESCRIPTION:ร้องเพลง\nLocal time: 2026-12-15 18:00 GMT+7 (Asia/Bangkok).\nDuration is an estimate (2h)\, actual stream length may vary.\nSchedule source: Polygon Project's weekly schedule for all its members\, published ahead of Lucene Ch.'s own schedule video.
+DESCRIPTION:ร้องเพลง\nLocal time: 2026-12-15 18:00 GMT+7 (Asia/Bangkok).\nDuration is an estimate (2h)\, actual stream length may vary.\nSchedule source: https://www.youtube.com/watch?v=O4FtQpWRAB8
 URL:https://www.youtube.com/@LucenePLG/live
 LOCATION:YouTube - Lucene Ch.
 STATUS:CONFIRMED
@@ -190,13 +190,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lucene-schedule-2026-12-17@lucenech
-DTSTAMP:20261213T131522Z
-SEQUENCE:0
-X-SCHEDULE-SOURCE:polygon
+DTSTAMP:20261214T131526Z
+SEQUENCE:1
+X-SCHEDULE-SOURCE:youtube
 DTSTART:20261217T073000Z
 DTEND:20261217T093000Z
 SUMMARY:[Lucene Ch.] ลุ้นดวงกับเน่
-DESCRIPTION:ลุ้นดวงกับเน่\nLocal time: 2026-12-17 14:30 GMT+7 (Asia/Bangkok).\nDuration is an estimate (2h)\, actual stream length may vary.\nSchedule source: Polygon Project's weekly schedule for all its members\, published ahead of Lucene Ch.'s own schedule video.
+DESCRIPTION:ลุ้นดวงกับเน่\nLocal time: 2026-12-17 14:30 GMT+7 (Asia/Bangkok).\nDuration is an estimate (2h)\, actual stream length may vary.\nSchedule source: https://www.youtube.com/watch?v=O4FtQpWRAB8
 URL:https://www.youtube.com/@LucenePLG/live
 LOCATION:YouTube - Lucene Ch.
 STATUS:CONFIRMED
@@ -204,13 +204,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lucene-schedule-2026-12-18@lucenech
-DTSTAMP:20261213T131522Z
-SEQUENCE:0
-X-SCHEDULE-SOURCE:polygon
+DTSTAMP:20261214T131526Z
+SEQUENCE:1
+X-SCHEDULE-SOURCE:youtube
 DTSTART:20261218T140000Z
 DTEND:20261218T160000Z
 SUMMARY:[Lucene Ch.] สุ่มเน่ในร่างต่างๆ มาคุยกันคุณ
-DESCRIPTION:สุ่มเน่ในร่างต่างๆ มาคุยกันคุณ\nLocal time: 2026-12-18 21:00 GMT+7 (Asia/Bangkok).\nDuration is an estimate (2h)\, actual stream length may vary.\nSchedule source: Polygon Project's weekly schedule for all its members\, published ahead of Lucene Ch.'s own schedule video.
+DESCRIPTION:สุ่มเน่ในร่างต่างๆ มาคุยกันคุณ\nLocal time: 2026-12-18 21:00 GMT+7 (Asia/Bangkok).\nDuration is an estimate (2h)\, actual stream length may vary.\nSchedule source: https://www.youtube.com/watch?v=O4FtQpWRAB8
 URL:https://www.youtube.com/@LucenePLG/live
 LOCATION:YouTube - Lucene Ch.
 STATUS:CONFIRMED
@@ -218,13 +218,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lucene-schedule-2026-12-20@lucenech
-DTSTAMP:20261213T131522Z
-SEQUENCE:0
-X-SCHEDULE-SOURCE:polygon
+DTSTAMP:20261214T131526Z
+SEQUENCE:1
+X-SCHEDULE-SOURCE:youtube
 DTSTART:20261220T140000Z
 DTEND:20261220T160000Z
 SUMMARY:[Lucene Ch.] Q&A การจีบ
-DESCRIPTION:Q&A การจีบ\nLocal time: 2026-12-20 21:00 GMT+7 (Asia/Bangkok).\nDuration is an estimate (2h)\, actual stream length may vary.\nSchedule source: Polygon Project's weekly schedule for all its members\, published ahead of Lucene Ch.'s own schedule video.
+DESCRIPTION:Q&A การจีบ\nLocal time: 2026-12-20 21:00 GMT+7 (Asia/Bangkok).\nDuration is an estimate (2h)\, actual stream length may vary.\nSchedule source: https://www.youtube.com/watch?v=O4FtQpWRAB8
 URL:https://www.youtube.com/@LucenePLG/live
 LOCATION:YouTube - Lucene Ch.
 STATUS:CONFIRMED
